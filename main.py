@@ -8,9 +8,9 @@ trap and the move that beats it, to /output/entry.txt.
 import os
 
 LINE = (
-    "When a bug vanishes under the debugger, stop chasing the code "
-    "and log the state at the boundary where it was last true: races "
-    "and heisenbugs only confess to records, never to reruns."
+    "If the bug hides whenever you watch it, do not watch harder: "
+    "record the inputs, the clock and the state at the last honest "
+    "moment, because timing bugs confess to logs, never to staring."
 )
 
 
